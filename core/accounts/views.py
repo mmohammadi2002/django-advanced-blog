@@ -1,1 +1,8 @@
-# Create your views here.
+import time
+from django.http import HttpResponse 
+from .tasks import sendEmail
+
+
+def send_email(request):
+    sendEmail.delay()
+    return HttpResponse('<h1>Done sending</h1>')
