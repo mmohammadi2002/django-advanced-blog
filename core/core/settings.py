@@ -49,6 +49,7 @@ INSTALLED_APPS = [
     "rest_framework_simplejwt",
     "mail_templated",
     "djoser",
+    "django_celery_beat"
 ]
 
 MIDDLEWARE = [
@@ -161,3 +162,8 @@ EMAIL_PORT = 25
 EMAIL_USE_TLS = False
 EMAIL_HOST_USER = ""
 EMAIL_HOST_PASSWORD = ""
+
+
+# celery configs
+CELERY_BROKER_URL = 'redis://redis:6379/1'
+
